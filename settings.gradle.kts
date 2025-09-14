@@ -24,6 +24,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "billion47Task"
+rootProject.name = "CallLogTask"
 include(":app")
  
